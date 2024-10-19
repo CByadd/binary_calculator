@@ -1,0 +1,16 @@
+{
+  "usesTypeScript": false,
+  "usesCssModule": true,
+  "testLibrary": "None",
+  "component": {
+    "default": {
+      "path": "src/components",
+      "withStyle": true,
+      "withTest": false,
+      "withStory": false,
+      "withLazy": false
+    }
+  },
+  "usesStyledComponents": false,
+  "cssPreprocessor": "css"
+}

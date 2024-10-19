@@ -1,0 +1,107 @@
+
+
+.bit{
+    color: rgb(30, 162, 223);
+}
+
+.binaryValue{
+    color: red;
+
+}
+
+.power{
+    color: rgb(238, 19, 227);
+    position: absolute;
+    /* background: lightgreen; */
+    right: -7px;
+    font-size: .7rem;
+    top: -7px;
+}
+
+.power_hold{
+    display: flex;
+    position: relative;
+    width: max-content;
+   margin-right: 20px;
+}
+.value{
+    color: rgb(64, 160, 64);
+}
+
+
+.step_cont{
+    display: flex;
+    width: 80%;
+    flex-wrap: wrap;
+    margin: 1rem;
+    height: max-content;
+    /* background: white; */
+    gap: 1rem;
+    align-items: center;
+    
+}
+
+.step_holder{
+    display: flex;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 4px;
+    font-size: 1rem;
+    height: max-content;
+    /* background: lightgrey; */
+
+}
+
+.step_holderx{
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    margin-left: 5%;
+}
+
+.stepvalue{
+    display: flex;
+    height: max-content;
+    flex-wrap: wrap;
+    align-items: center;
+    /* justify-content: center; */
+    width: 100%;
+    
+    /* background: cyan; */
+}
+
+.binary_main_container{
+    width: 90dvw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: center; */
+    background: rgb(0, 0, 0);
+    min-height: 100dvh;
+    height: auto;
+    overflow: hidden;
+    flex-wrap: wrap;
+}
+
+
+.binary_main_container input{
+    width: 90%;
+    height: 3rem;
+    padding-left: 20px;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    font-size: 1.2rem;
+}
+
+.result_container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}

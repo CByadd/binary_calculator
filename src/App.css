@@ -1,0 +1,87 @@
+@font-face {
+  font-family: trap;
+  src: url('../src/styles/Fonts/Trap.otf');
+}
+
+
+*{
+  font-family: trap;
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  background: rgb(0, 0, 0);
+  color: aliceblue;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100dvh;
+  width: 100dvw;
+  overflow: hidden;
+}
+
+h2{
+  margin-top: 5rem;
+  text-align: center;
+}
+
+select{
+  width: 95%;
+  padding-left: 15px;
+  height: 50px;
+  border-radius: 10px;
+  outline: none;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+h4{
+  margin-left: 20px;
+  width: 100%;
+  margin-bottom: 1.2rem;
+}
+
+button{
+  width: 95px;
+  height: 40px;
+  border-radius: 5px;
+  outline: none;
+  border: none;
+  margin: 1rem;
+  font-size: .7rem;
+  font-weight: 1000;
+  /* border: 1px solid red; */
+  transition: .3s ease;
+  background: white;
+  color: black;
+}
+
+
+button:hover{
+  background: rgb(0, 0, 0);
+  border: 2px rgb(255, 255, 255) solid;
+  color: white;
+}
+
+
+
+h3{
+  width: 90%;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  height: 50px;
+  /* margin-top: 2rem; */
+  font-size: 1em;
+ 
+  
+}
+
+
+
+h3 a{
+  font-size: 1.2rem;
+  margin-left: 7px;
+  color: lime;
+}
