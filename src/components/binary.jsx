@@ -24,6 +24,12 @@ export const Binary = () => {
         setErrorMessage("");
     };
 
+    const handleKeyDown = (e) => {
+        if (e.key === 'Enter') {
+            convertToDecimal();
+        }
+    };
+
     const getBase = () => {
         switch (selectedBase) {
             case '0b':
@@ -83,12 +89,13 @@ export const Binary = () => {
                 type="text"
                 value={inputValue}
                 onChange={handleInputChange}
+                onKeyDown={handleKeyDown} // Check for Enter key
                 placeholder={`Enter the number`}
             />
            <div className={styles.controls}>
-           <button onClick={convertToDecimal}>Convert</button>
-            <button onClick={() => setShowSteps(!showSteps)}>{showSteps ? "Hide Steps" : "Show Steps"}</button>
-            <button onClick={() => setShowValues(!showValues)}>{showValues ? "Hide Values" : "Show Values"}</button>
+               <button onClick={convertToDecimal}>Convert</button>
+               <button onClick={() => setShowSteps(!showSteps)}>{showSteps ? "Hide Steps" : "Show Steps"}</button>
+               <button onClick={() => setShowValues(!showValues)}>{showValues ? "Hide Values" : "Show Values"}</button>
            </div>
 
             {errorMessage && <p style={{ color: 'red' }}>{errorMessage}</p>}
@@ -97,14 +104,10 @@ export const Binary = () => {
                 <div className={styles.result_container}>
                     <h3>Integer Value: <a>{decimalOutput}</a></h3>
 
-                    {/* Buttons to toggle steps and values */}
-              
-
                     {/* Step-by-step conversion */}
                     {showSteps && (
                         <div className={styles.steps_Main_container}>
                             <h4>Conversion Steps:</h4>
-                            
                             <div className={styles.step_cont}>
                                 {conversionSteps.map((step, index) => (
                                     <div key={index} className={styles.step_holder}>
