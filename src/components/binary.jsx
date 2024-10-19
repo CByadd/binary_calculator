@@ -137,6 +137,11 @@ export const Binary = () => {
                     )}
                 </div>
             )}
+
+
+
+{/* <h6>Srinivash</h6> */}
+
         </div>
     );
 };

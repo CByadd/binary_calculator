@@ -8,6 +8,7 @@ function App() {
   return (
    <>
    <Binary/>
+   <h6>Srinivash</h6>
    </>
   );
 }

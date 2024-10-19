@@ -3,6 +3,11 @@
   src: url('../src/styles/Fonts/Trap.otf');
 }
 
+@font-face {
+  font-family: lucy;
+  src: url(../src/styles/Fonts/Lucy.ttf);
+}
+
 
 *{
   font-family: trap;
@@ -10,15 +15,22 @@
   padding: 0;
 }
 
+
+*::-webkit-scrollbar{
+  display: none;
+}
+
 body{
   background: rgb(0, 0, 0);
   color: aliceblue;
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 100dvh;
+  height: max-content;
   width: 100dvw;
-  overflow: hidden;
+  z-index: 100;
+  overflow-x: hidden;
 }
 
 h2{
@@ -86,3 +98,77 @@ h3 a{
   color: lime;
 }
 
+
+
+h6{
+  display: flex;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  /* background: red; */
+  justify-content: center;
+  margin-top: 3rem;
+  align-items: center;
+  font-size: 2.8rem;
+  font-weight: 300;
+  font-family: lucy;
+  background: linear-gradient(
+    to right,
+    #ff0000 0%,  /* Red */
+    #e60000 7%, 
+    #cc0000 14%, 
+    #b30000 21%, 
+    #990000 28%, 
+    #800000 35%, 
+    #660000 42%, 
+    #4d0000 49%, 
+    #330000 56%, 
+    #1a0000 63%, 
+    #000000 70% 
+);
+-webkit-background-clip: text;
+background-clip: text;
+-webkit-text-fill-color: transparent;
+text-fill-color: transparent;
+background-size: 500% auto;
+animation: textShine 5s ease-in-out infinite alternate;
+}
+
+
+
+@keyframes textShine {
+  0% {
+      background-position: 0% 50%;
+  }
+  50%{
+    background-position: 40% 50%;
+  }
+  100% {
+      background-position: 100% 50%;
+  }
+}
+
+
+
+@media screen and (max-width: 768px){
+  ::-webkit-scrollbar {
+      -webkit-appearance: none;
+      background: black;
+      width: 0px;
+background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb{
+    background: black;
+  }
+}
+
+html::-webkit-scrollbar, body::-webkit-scrollbar {
+  display: none;  /* For Chrome, Safari, and Opera */
+}
+
+html, body {
+  overflow: -moz-scrollbars-none;
+  -ms-overflow-style: none;  /* For Internet Explorer and Edge */
+  scrollbar-width: none;  /* For Firefox */
+}

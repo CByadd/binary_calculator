@@ -81,9 +81,9 @@
     align-items: center;
     /* justify-content: center; */
     background: rgb(0, 0, 0);
-    min-height: 100dvh;
-    height: auto;
-    overflow: hidden;
+    min-height: 80dvh;
+    height: max-content;
+    overflow-x: hidden;
     flex-wrap: wrap;
 }
 
